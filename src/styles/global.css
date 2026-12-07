@@ -712,6 +712,69 @@ a:hover,
    SHARED COMPONENTS
    =========================================== */
 
+/* Timeline (CV) */
+.timeline-item .dot {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.timeline-item .timeline-line {
+    transition: background-color 0.2s ease;
+}
+
+.timeline-item .timeline-content {
+    padding: 0.75rem 1rem;
+    margin-top: -0.5rem;
+    margin-bottom: 1.25rem;
+    border-radius: 0.5rem;
+    border: 1px solid transparent;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.timeline-item .timeline-title,
+.timeline-item .timeline-period {
+    transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.timeline-item:hover .dot {
+    transform: scale(1.35);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.timeline-item:hover .timeline-line {
+    background-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.timeline-item:hover .timeline-content {
+    background-color: var(--surface);
+    border-color: var(--border);
+    transform: translateX(4px);
+    box-shadow: 0 2px 8px color-mix(in srgb, var(--foreground) 6%, transparent);
+}
+
+.timeline-item:hover .timeline-title {
+    color: var(--accent);
+}
+
+.timeline-item:hover .timeline-period {
+    color: var(--accent);
+    opacity: 1;
+}
+
+/* CV Markdown Groups (Skills, Extra-Curricular) */
+.cv-prose li {
+    padding: 0.35rem 0.65rem;
+    margin-left: -0.65rem;
+    border-radius: 0.375rem;
+    border: 1px solid transparent;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cv-prose li:hover {
+    background-color: var(--surface);
+    border-color: var(--border);
+    transform: translateX(4px);
+}
+
 /* Back Link */
 .back-link {
     font-size: 0.85rem;
