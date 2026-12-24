@@ -245,13 +245,13 @@ $$
 This is the objective function an insurance company seeks to maximize. 
 
 
-## Simplificaciones
-De manera que una aseguradora tendría que ajustar las distribuciones $i(t)$, $N(t)$ buscando maximizar $\langle \Pi \rangle$. Hay otras
-muchas consideraciones que no se han tenido en cuenta como que los clientes pueden dejarlo, existen planes distintos en las aseguradoras de manera que
-al fallecer no todos los clientes reciben lo mismo pero tampoco pagan lo mismo. Las aseguradoras utilizan una distribución $dp(t \mid \tau)$  distinta que tiene
-en cuenta otros muchos factores de riesgo no solo la edad... Además hablando de riesgo no solo debe de tenerse en cuenta el beneficio promedio por cliente
-si no el flujo de caja, aunque una aseguradora pueda ser rentable en promedio en tiempo infinito una serie de fallecimientos en un tiempo determinado
-podría romper la caja y hacer quebrar la empresa.
+## Simplifications
+
+Thus, an insurance company would need to adjust the distributions $$i(t)$$ and $$N(t)$$ in order to maximize $$\langle \Pi \rangle$$. However, there are many other considerations that have not been taken into account: customers can cancel their policies, and insurers offer different plans so that not all customers receive the same payout upon death, nor do they pay the same premiums. Insurers also use a different distribution $$dp(\tau \mid t)$$ that accounts for many other risk factors beyond just age.
+
+Furthermore, when talking about risk, it is not enough to consider only the average profit per customer—cash flow is also crucial. Even if an insurer is profitable on average over an infinite time horizon, a cluster of deaths within a short period could deplete its cash reserves and bankrupt the company.
+
+
 
 ---
 
