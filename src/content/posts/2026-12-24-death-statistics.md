@@ -195,7 +195,7 @@ $$
 Integrating over the entry profile gives the total proportion of customers who survive past $$T_{max}$$:
 
 $$
-p_{surv} = \int_{0}^{T_{max}} N(t) \cdot p_{surv}(t) \, dt = \int_{0}^{T_{max}} N(t) \cdot \frac{S(T_{max})}{S(t)} \, dt
+p_{surv} = \int_{0}^{T_{max}} N(t) \cdot p_{surv}(t) \, dt = S(T_{max}) \int_{0}^{T_{max}} \frac{N(t)}{S(t)} \, dt
 $$
 
 ## Expected Cost per Customer
